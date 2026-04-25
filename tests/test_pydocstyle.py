@@ -17,7 +17,7 @@ import pytest
 
 
 ROOT = Path(__file__).resolve().parent.parent
-TARGETS = ["src", "tests"]
+TARGETS = ["src", "tests", "setup.py"]
 
 
 def _pydocstyle_available() -> bool:
